@@ -694,7 +694,7 @@ i.e. the only rows which are only one prime power *p*<sup>*r*</sup> (not countin
 |399||*b* = 21 × *m*<sup>2</sup>, *b* = 57 × *m*<sup>2</sup>, *b* = 133 × *m*<sup>2</sup>|
 |400|||
 
-(for the *n* such that *Zs*(*n*, *b*, 1) is different from *Φ*<sub>*n*</sub>(*b*) (i.e. *Φ*<sub>*n*</sub>(*b*) is not coprime to *n*) for given base *b* (none of these *n* are in https://oeis.org/A253235), see: https://oeis.org/A093106 (*b* = 2), https://oeis.org/A093107 (*b* = 3), https://oeis.org/A093108 (*b* = 4), https://oeis.org/A093109 (*b* = 5))
+(for the *n* such that *Zs*(*n*, *b*, 1) is different from *Φ*<sub>*n*</sub>(*b*) (i.e. *Φ*<sub>*n*</sub>(*b*) is not coprime to *n*) for given base *b* (none of these *n* are in https://oeis.org/A253235), see: https://oeis.org/A093106 (*b* = 2), https://oeis.org/A093107 (*b* = 3), https://oeis.org/A093108 (*b* = 4), https://oeis.org/A093109 (*b* = 5), https://oeis.org/A399912 (*b* = 10))
 
 (for the *n* such that *Φ*<sub>*n*</sub>(*b*) can be *p* × *Zs*(*n*, *b*, 1) for prime *p*, see (ignore the numbers < *p* in these sequences, in fact, the numbers < *p* in these sequences are exactly the divisors of *p*−1), see: https://oeis.org/A000079 (*p* = 2), https://oeis.org/A038754 (*p* = 3), https://oeis.org/A245478 (*p* = 5), https://oeis.org/A245479 (*p* = 7), https://oeis.org/A245480 (*p* = 11), https://oeis.org/A245481 (*p* = 13))
 
