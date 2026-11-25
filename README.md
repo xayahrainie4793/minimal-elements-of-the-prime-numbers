@@ -564,7 +564,7 @@ This is the list of the known generalized repunit (probable) primes in bases 2 �
 |4|2 (this is all, since (4<sup>*n*</sup>−1)/3 = (2<sup>*n*</sup>−1) × (2<sup>*n*</sup>+1) / 3, and both 2<sup>*n*</sup>−1 and 2<sup>*n*</sup>+1 are > 3 for *n* > 2, thus this factorization is nontrivial for *n* > 2)|(∞)|–|
 |5|3, 7, 11, 13, 47, 127, 149, 181, 619, 929, 3407, 10949, 13241, 13873, 16519, *201359*, *396413*, *1888279*, *3300593*, ..., *4939471*, ..., *5154509*, ...|3300593|https://oeis.org/A004061|
 |6|2, 3, 7, 29, 71, 127, 271, 509, 1049, 6389, 6883, 10613, 19889, *79987*, *608099*, *1365019*, *3360347*, ...|3360347|https://oeis.org/A004062|
-|7|5, 13, 131, 149, 1699, 14221, *35201*, *126037*, *371669*, *1264699*, ...|1264699|https://oeis.org/A004063|
+|7|5, 13, 131, 149, 1699, 14221, *35201*, *126037*, *371669*, *1264699*, *1453553*, ...|1453553|https://oeis.org/A004063|
 |8|3 (this is all, since (8<sup>*n*</sup>−1)/7 = (2<sup>*n*</sup>−1) × (4<sup>*n*</sup>+2<sup>*n*</sup>+1) / 7, and both 2<sup>*n*</sup>−1 and 4<sup>*n*</sup>+2<sup>*n*</sup>+1 are > 7 for *n* > 3, thus this factorization is nontrivial for *n* > 3, it only remains to check the cases *n* = 2 and *n* = 3, but (8<sup>2</sup>−1)/7 = 9 = 3<sup>2</sup> is not prime)|(∞)|–|
 |9|(not exist, since (9<sup>*n*</sup>−1)/8 = (3<sup>*n*</sup>−1) × (3<sup>*n*</sup>+1) / 8, and both 3<sup>*n*</sup>−1 and 3<sup>*n*</sup>+1 are > 8 for *n* > 2, thus this factorization is nontrivial for *n* > 2, it only remains to check the case *n* = 2, but (9<sup>2</sup>−1)/8 = 10 = 2 × 5 is not prime)|(∞)|–|
 |10|2, 19, 23, 317, 1031, 49081, 86453, 109297, *270343*, *5794777*, *8177207*, ...|10800000|https://oeis.org/A004023|
