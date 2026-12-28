@@ -1,4 +1,4 @@
-A Prime Game:
+A prime game:
 
 Write down a multidigit prime number (i.e. a prime number > 10), and I can always strike out 0 or more digits to get a prime in this list:
 
